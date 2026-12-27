@@ -2,11 +2,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
--brand-shorter-name = Mullvad Browser
--brand-short-name = Mullvad Browser
--brand-full-name = Mullvad Browser
+-brand-shorter-name = Comet
+-brand-short-name = Comet
+-brand-full-name = Comet
 # This brand name can be used in messages where the product name needs to
 # remain unchanged across different versions (Nightly, Beta, etc.).
--brand-product-name = Mullvad Browser
--vendor-short-name = Mullvad
-trademarkInfo = Mullvad Browser and the Mullvad Browser logos are trademarks of Mullvad VPN AB.
+-brand-product-name = Comet
+-vendor-short-name = Maxido
+trademarkInfo = Comet is based on open source code from Mozilla, the Tor Project and Mullvad, and is not affiliated with them.
