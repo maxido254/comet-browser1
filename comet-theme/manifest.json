@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "Comet Purple",
+  "version": "1.0",
+  "browser_specific_settings": { "gecko": { "id": "purple@comet.maxido" } },
+  "theme": {
+    "colors": {
+      "frame": "#0E0818",
+      "tab_background_text": "#AB9DC9",
+      "tab_selected": "#2A1D47",
+      "tab_text": "#F1EBFC",
+      "tab_line": "#B79CFF",
+      "toolbar": "#2A1D47",
+      "toolbar_text": "#F1EBFC",
+      "toolbar_field": "#1F1535",
+      "toolbar_field_text": "#F1EBFC",
+      "toolbar_field_border_focus": "#B79CFF",
+      "popup": "#1F1535",
+      "popup_text": "#F1EBFC",
+      "popup_highlight": "#4A3389"
+    }
+  }
+}

@@ -1,10 +1,13 @@
 . $topsrcdir/browser/config/mozconfigs/base-browser
 
-export MOZ_APP_BASENAME=MullvadBrowser
-mk_add_options MOZ_APP_DISPLAYNAME="Mullvad Browser"
+export MOZ_APP_BASENAME=Comet
+mk_add_options MOZ_APP_DISPLAYNAME="Comet"
 
-ac_add_options --with-user-appdir=Mullvad
+ac_add_options --with-user-appdir=Comet
 
 ac_add_options --with-relative-data-dir=../Data
 
-ac_add_options --with-distribution-id=net.mullvad
+ac_add_options --with-distribution-id=com.maxido.comet
+
+# Comet has no update server yet, so never fetch Mullvad's updates.
+ac_add_options --disable-updater
